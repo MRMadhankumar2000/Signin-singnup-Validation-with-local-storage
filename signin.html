@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-in</title>
+  <link rel="stylesheet" href="./CSS/signin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="container">
+    <h3>Sign in</h3>
+    <form action="" id="loginForm">
+      <div class="formgroup">
+        <label for="loginUsername">User Name</label>
+        <input type="text" id="loginUsername" class="username" placeholder="Enter the Username">
+        <p>Error Message</p>
+      </div>
+
+      <div class="formgroup">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" class="password" placeholder="Enter the Password">
+        <p>Error Message</p>
+      </div>
+
+      <button>Submit</button>
+    </form>
+
+    <div class="line">
+      <span></span>
+      <p>Already have account</p>
+      <span></span>
+    </div>
+
+    <div class="account">
+      <a href="#"><i class="fa-brands fa-google"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-apple"></i></a>
+    </div>
+
+  </div>
+
+  <p class="signup">Or<a href="./index.html">sign up</a>here</p>
+
+  <script src="./JS/signin.js"></script>
+</body>
+
+</html>

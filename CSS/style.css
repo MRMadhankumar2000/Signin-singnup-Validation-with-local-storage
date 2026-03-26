@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 27em;
+    height: 40em;
+    box-shadow: 0 0 .5rem .3rem #dfe4ea;
+    border-radius: 1rem;
+    padding: 1rem;
+    position: relative;
+}
+
+form {
+    padding: 1rem;
+}
+
+.container h3 {
+    text-align: center;
+}
+
+.formgroup {
+    margin: 1rem 0;
+    height: 6%;
+}
+
+.formgroup label {
+    display: block;
+    margin-bottom: .5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.formgroup input {
+    width: 100%;
+    height: 2.5em;
+    margin-bottom: .5rem;
+    padding-left: .5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    outline: none;
+    border: 2px solid #a4b0be;
+    border-radius: .3rem;
+}
+
+.formgroup p {
+    font-weight: 500;
+    visibility: hidden;
+}
+
+button {
+    width: 100%;
+    padding: .5rem 0;
+    border: none;
+    font-weight: 600;
+    border-radius: .2rem;
+    background: #5352ed;
+    cursor: pointer;
+    color: white;
+    transition: .5s;
+    margin: 1rem 0;
+}
+
+button:hover {
+    background: #ff6b81;
+    color: white;
+}
+
+.container .line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line span {
+    border: 1px solid #a4b0be;
+    height: 0;
+    width: 5rem;
+    margin: 0 .5rem;
+}
+
+.container .account {
+    position: absolute;
+    width: 7em;
+    font-size: 2rem;
+    display: flex;
+    justify-content: space-evenly;
+    bottom: 1.2em;
+    left: 3.2em;
+}
+
+.account i {
+    color: #5352ed;
+    transition: .5s;
+}
+
+.account i:hover {
+    color: #ff6b81;
+}
+
+.already-acc {
+    margin-top: 1.5rem;
+}
+
+.already-acc a {
+    color: #5352ed;
+    font-weight: 500;
+}
+
+
+.formgroup.error input{
+    border-color: #fc5c65;
+}
+
+.formgroup.error p{
+    color: #fc5c65;
+    visibility: visible;
+}
+
+.formgroup.success input{
+    border-color: #20bf6b;
+}
